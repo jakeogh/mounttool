@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mounttool"
+version = "1!0.0.1787633998"
+description = "Common mount related functions"
+authors = [
+    { name = "Justin Keogh", email = "github.com@v6y.net" },
+]
+dependencies = [
+    "psutil",
+    "asserttool @ git+https://github.com/jakeogh/asserttool@4bd23a06c2161e488415acde89c29537e6720cc1",
+    "hs @ git+https://github.com/jakeogh/hs@b33c88f35cd24e773fea6ca4758193c9e815536d",
+    "pathtool @ git+https://github.com/jakeogh/pathtool@8ad5953a4328e53c4e567de8349b863ebce0e67e",
+]
+license = "ISC"
+requires-python = ">=3.12"
+
+[project.urls]
+Homepage = "https://github.com/jakeogh/mounttool"
+
+[project.scripts]
+mounttool = "mounttool.mounttool:mounttool"
+
+[tool.setuptools]
+include-package-data = true
+zip-safe = false
+packages = ["mounttool"]
+
+[tool.setuptools.package-data]
+mounttool = [
+    "py.typed",
+]
