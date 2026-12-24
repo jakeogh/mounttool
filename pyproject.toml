@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mounttool"
-version = "1!0.0.1798149527"
+version = "1!0.0.1798150564"
 description = "Common mount related functions"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
 ]
 dependencies = [
     "psutil",
-    "asserttool @ git+https://github.com/jakeogh/asserttool@41fcd55b70349ba977f0af9e7081a49961576a8d",
+    "asserttool @ git+https://github.com/jakeogh/asserttool@1d743e1ec937d78aa668fcfd8f2e8fbf0b7c5dde",
     "hs @ git+https://github.com/jakeogh/hs@38f44d64cc8d12c41c5e6b470c3313a7a37c6f57",
     "pathtool @ git+https://github.com/jakeogh/pathtool@1c560f31a11702dea8abc90ffd00bb70bcd532c1",
 ]
