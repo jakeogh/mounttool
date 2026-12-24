@@ -4,16 +4,16 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mounttool"
-version = "1!0.0.1787633998"
+version = "1!0.0.1798137947"
 description = "Common mount related functions"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
 ]
 dependencies = [
     "psutil",
-    "asserttool @ git+https://github.com/jakeogh/asserttool@4bd23a06c2161e488415acde89c29537e6720cc1",
-    "hs @ git+https://github.com/jakeogh/hs@b33c88f35cd24e773fea6ca4758193c9e815536d",
-    "pathtool @ git+https://github.com/jakeogh/pathtool@8ad5953a4328e53c4e567de8349b863ebce0e67e",
+    "asserttool @ git+https://github.com/jakeogh/asserttool@bfde02dad9bc7f1423b70febf80c2f1780a20624",
+    "hs @ git+https://github.com/jakeogh/hs@38f44d64cc8d12c41c5e6b470c3313a7a37c6f57",
+    "pathtool @ git+https://github.com/jakeogh/pathtool@912fd753bbe5c0ec5385e75aff935135079a1222",
 ]
 license = "ISC"
 requires-python = ">=3.12"
